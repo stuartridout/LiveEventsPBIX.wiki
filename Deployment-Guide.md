@@ -2,14 +2,31 @@
 
 You need Power BI Desktop which is available from https://powerbi.microsoft.com/en-us/desktop/ 
 
-## Step 1 - Obtain the data
+## Step 1 - Obtain the dashboard files
 
-You need to download two CSV files from the Live Event.  Details about how to do this are at https://support.office.com/en-us/article/Manage-a-live-event-recording-and-reports-in-Teams-6d1f5da9-74b7-4771-977d-b89eba194578
+Download the whole solution from [GitHub](https://github.com/stuartridout/LiveEventsPBIX/archive/master.zip)
+
+## Step 2 - Obtain the data from Teams live event
+
+You need to download two CSV files from the live event.  Details about how to do this are at https://support.office.com/en-us/article/Manage-a-live-event-recording-and-reports-in-Teams-6d1f5da9-74b7-4771-977d-b89eba194578
 
 * Attendee engagement report (AttendeeReport.csv)
 * Q&A report (Qna_Report.csv)
 
-## Step 2 - Update the Power BI Dashboard with the new data
+## Step 3 - Add the data into the live events log master file 
+
+In the file downloaded as part of Step 1 is an Excel file (Live Event Logs.xls) that will be the source of the Power BI report.  This is where you will add your attendee and Q&A data.
+
+1. Open the file in Excel
+1. Browse to the **Events** tab
+1. Add your event in the table by assigning it a number and a title.  You can replace the "First Event" when you are first setting up your events.
+1. Browse to the **Attendees** tab
+1. Open your AttendeeReport.csv that you downloaded from Microsoft Teams
+1. Copy the data (excluding headers) and paste into the next available row on the **Attendees** tab in the master log file. Be sure not to overwrite data if maintaining multiple events in a series. 
+1. You will be left with a blank column at the end, Event ID. Add the event ID from the correct event in the **Events** tab that you added earlier.  Fill this down so all entries have the correct ID.
+1. Do the same with the Qna_Report.csv file by copying the data and pasting into the **QandA** tab, adding the Event ID into the final column in the same way as you did for Attendees.
+
+## Step 4 - Update the Power BI Dashboard with the new data
 
 1. Open the Live Events Analytics.pbix file in Power BI Desktop.  
 This will load the dashboard with the demo data that it was populated with.
