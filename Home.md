@@ -12,3 +12,7 @@ When running Live Events in Microsoft Teams you have logs available to you for a
 This report enables live event administrators to analyse the data from their events in an easily consumed report using Power BI.
 
 ![Power BI Dashboard showing sample data for a Teams live event](./images/liveeventoverview.png)
+
+# Features
+
+The Power BI report supports multiple events in a series so you can analyse trends across multiple events.
