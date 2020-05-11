@@ -31,19 +31,13 @@ In the file downloaded as part of Step 1 is an Excel file (Live Event Logs.xls) 
 1. Open the Live Events Analytics.pbix file in Power BI Desktop.  
 This will load the dashboard with the demo data that it was populated with.
 1. In the Fields panel on the right hand side select the ellipsis … for Attendee Data and then Edit Query
-
 ![Fields Panel in Power BI](./images/datasource.png)
-
 1. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
 A pop up will be shown.
-
 ![Query Settings Panel in Power BI](./images/querysettings.png)
-
 1. In the File path click Browse… and find your AttendeeReport.csv that you downloaded from your Live Event and click OK.
 1. Click on Q&A Data in the Queries panel on the left hand panel
-
 ![Queries Panel in Power BI](./images/sourcespanel.png)
-
 1. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
 A pop up will be shown.
 1. In the File path click Browse… and find your Qna_Report.csv that you downloaded from your Live Event and click OK.
