@@ -13,6 +13,6 @@ This report enables live event administrators to analyse the data from their eve
 
 ![Power BI Dashboard showing sample data for a Teams live event](./images/liveeventoverview.png)
 
-# Features
+### Features
 
 The Power BI report supports multiple events in a series so you can analyse trends across multiple events.
