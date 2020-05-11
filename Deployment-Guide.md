@@ -2,14 +2,14 @@
 
 You need Power BI Desktop which is available from https://powerbi.microsoft.com/en-us/desktop/ 
 
-**Obtain the data**
+## Step 1 - Obtain the data
 
 You need to download two CSV files from the Live Event.  Details about how to do this are at https://support.office.com/en-us/article/Manage-a-live-event-recording-and-reports-in-Teams-6d1f5da9-74b7-4771-977d-b89eba194578
 
 * Attendee engagement report (AttendeeReport.csv)
 * Q&A report (Qna_Report.csv)
 
-**Update the Power BI Dashboard with the new data**
+## Step 2 - Update the Power BI Dashboard with the new data
 
 1. Open the Live Events Analytics.pbix file in Power BI Desktop.  
 This will load the dashboard with the demo data that it was populated with.
@@ -24,7 +24,7 @@ A pop up will be shown.
 1. Click the Close & Apply button at the left of the toolbar.
 1. Depending on the data it might take a couple of minutes to apply the settings and update the queries.  There will be a white box that is shown in the middle of the screen that indicates progress.
 
-**Understanding the data**
+## Understanding the data
  
 **Time adjustment:** It is important to note that times for leaving, joining and questions are in UTC so you may need to be aware that times may be displayed differently e.g. showing an hour earlier than actuals for BST.
 
