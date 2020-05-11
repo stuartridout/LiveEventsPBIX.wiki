@@ -31,18 +31,32 @@ In the file downloaded as part of Step 1 is an Excel file (Live Event Logs.xls) 
 1. Open the Live Events Analytics.pbix file in Power BI Desktop.  
 This will load the dashboard with the demo data that it was populated with.
 1. In the Fields panel on the right hand side select the ellipsis … for Attendee Data and then Edit Query
+
 ![Fields Panel in Power BI](./images/datasource.png)
-1. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
+
+3. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
 A pop up will be shown.
+
 ![Query Settings Panel in Power BI](./images/querysettings.png)
-1. In the File path click Browse… and find your AttendeeReport.csv that you downloaded from your Live Event and click OK.
+
+4. In the File path click Browse… and find your **Live Events Logs.xlsx** that you updated with data from your Live Event and click OK.
 1. Click on Q&A Data in the Queries panel on the left hand panel
+
 ![Queries Panel in Power BI](./images/sourcespanel.png)
+
+6. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
+A pop up will be shown.
+1. In the File path click Browse… and find your **Live Events Logs.xlsx** that you downloaded from your Live Event and click OK.
+1. Click on **Events** in the Queries panel on the left hand panel
 1. In the Query Settings in the right hand pane select the cog icon next to Source at the top of the Applied Steps.
 A pop up will be shown.
-1. In the File path click Browse… and find your Qna_Report.csv that you downloaded from your Live Event and click OK.
-1. Click the Close & Apply button at the left of the toolbar.
+1. In the File path click Browse… and find your **Live Events Logs.xlsx** that you downloaded from your Live Event and click OK.
+1. Click the **Close & Apply** button at the left of the toolbar.
 1. Depending on the data it might take a couple of minutes to apply the settings and update the queries.  There will be a white box that is shown in the middle of the screen that indicates progress.
+
+## Subsequent updates to the data
+
+If you want to add further event data you only need to repeat Step 3.  If you move the **Live Events Logs.xlsx** file then you will need to repeat Step 4 to re-point to the correct data file.
 
 ## Understanding the data
  
