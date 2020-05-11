@@ -15,4 +15,14 @@ This report enables live event administrators to analyse the data from their eve
 
 ### Features
 
-The Power BI report supports multiple events in a series so you can analyse trends across multiple events.
+The Power BI report supports multiple events in a series so you can analyse trends across multiple events including
+
+* join and leave times
+* question posting by time
+* word cloud visualisation of the question key words
+* unique participants (over a series of events)
+* breakdown by email domain (where user is not anonymous)
+* user attendance patterns across a series of events
+* breakdown by operating system
+
+![Second page of Power BI report showing user attendance over a series of events and breakdown by operating system](./images/liveeventoverviewp2.png)
