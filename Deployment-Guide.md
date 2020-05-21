@@ -1,3 +1,6 @@
+| [Home](https://github.com/stuartridout/LiveEventsPBIX/wiki) | [Deployment Guide](https://github.com/stuartridout/LiveEventsPBIX/wiki/Deployment-Guide) |
+|---|---|
+
 **Pre-requisites**
 
 You need Power BI Desktop which is available from https://powerbi.microsoft.com/en-us/desktop/ 
