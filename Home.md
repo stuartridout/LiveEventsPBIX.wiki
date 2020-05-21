@@ -29,3 +29,7 @@ The Power BI report supports multiple events in a series so you can analyse tren
 * breakdown by operating system
 
 ![Second page of Power BI report showing user attendance over a series of events and breakdown by operating system](./images/liveeventoverviewp2.png)
+
+![Overview page of BI dashboard showing performance by event](./images/overviewpage.png)
+
+![User insights page of BI dashboard showing individual attendance by event](./images/userinsights.png)
