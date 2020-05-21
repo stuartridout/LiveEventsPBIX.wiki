@@ -79,3 +79,5 @@ If you want to add further event data you only need to repeat Step 3.  If you mo
 Question times for the graph are rounded down to the nearest five minute interval for aggregation in the graph.  As above (for joining and leaving activity) if someone posts a question after the event has closed this may impact the scaling of the graph.  You can use the same filtering as above to exclude outlier questions that may impact the graph.  See Joining and leaving activity above.
 
 The word cloud and content includes questions, responses and follow-up questions so you can click on a word cloud and it filters the content to include that word.
+
+![Screenshot showing word cloud](./images/liveeventoverviewp2.png)
