@@ -65,11 +65,9 @@ If you want to add further event data you only need to repeat Step 3.  If you mo
 
 ![Screenshot of Power BI report for live events](./images/liveeventoverview.png)
 
-**Time adjustment:** It is important to note that times for leaving, joining and questions are in UTC so you may need to be aware that times may be displayed differently e.g. showing an hour earlier than actuals for BST.
-
 **Joining and leaving activity:** Joining times and leaving times are rounded down to five minute intervals in the graph for display purposes.   These include people who joined early before the event started or who have joined late to watch the replay of the event after it has finished.   This may cause the joining and leaving graph to be compressed (as seen here).  You may wish to exclude these using the filter in Power BI.
 
-1. Expand the Filters pane on the right hand side, choose **RoundedTime**, change Filter type to Advanced filtering and use is before and is after to select your times.  Remember that times are in UTC so you may need to adjust accordingly. 
+1. Expand the Filters pane on the right hand side, choose **RoundedTime**, change Filter type to Advanced filtering and use is before and is after to select your times.   
 1. Click **Apply filter** at the bottom of the filter pane.
 
 ![Screenshot showing how to filter data in Power BI](./images/filteringdate.png)
@@ -81,3 +79,7 @@ Question times for the graph are rounded down to the nearest five minute interva
 The word cloud and content includes questions, responses and follow-up questions so you can click on a word cloud and it filters the content to include that word.
 
 ![Screenshot showing word cloud](./images/liveeventoverviewp2.png)
+
+## Changelog
+
+26/05/2020 - v5.1 - included support for local timezones so UTC timestamps (from live event logs) are now translated into local time zones at point of data refresh.
