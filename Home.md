@@ -3,6 +3,8 @@
 | [Home](https://github.com/stuartridout/LiveEventsPBIX/wiki) | [Deployment Guide](https://github.com/stuartridout/LiveEventsPBIX/wiki/Deployment-Guide) |
 |---|---|
 
+### UPDATE: 15th June 2020 - There is an updated Excel Events table format.  Be sure to check the Deployment Guide before updating.
+
 Teams delivers chat-based collaboration, calling, meetings, and live events, so you can expand the audience of your meetings. Teams live events is an extension of Teams meetings, enabling users to broadcast video and meeting content to a large online audience. These are meant for one-to-many communications where the host of the event is leading the interactions and audience participation is primarily to view the content shared by host
 
 When running Live Events in Microsoft Teams you have logs available to you for analysis after the event. Details about how to find these are in the Deployment Guide
