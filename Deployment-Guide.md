@@ -39,12 +39,12 @@ This will load the dashboard with the demo data that it was populated with.
 
 ![Toolbar navigation showing Transform data option expanded](./images/datasource.png)
 
-1. Click the **Change Source...** button at the bottom of the pop-up.
+3. Click the **Change Source...** button at the bottom of the pop-up.
 
 ![Data source settings panel](./images/sourcespanel.png)
 
-1. Find your **Live Events Logs.xlsx** that you downloaded from your Live Event and click OK.
-1. Depending on the data it might take a couple of minutes to apply the settings and update the queries.  There will be a white box that is shown in the middle of the screen that indicates progress.
+4. Find your **Live Events Logs.xlsx** that you downloaded from your Live Event and click OK.
+5. Depending on the data it might take a couple of minutes to apply the settings and update the queries.  There will be a white box that is shown in the middle of the screen that indicates progress.
 
 ## Subsequent updates to the data
 
