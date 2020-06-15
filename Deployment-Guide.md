@@ -86,5 +86,5 @@ The word cloud and content includes questions, responses and follow-up questions
 
 ## Changelog
 
-* 26/05/2020 - v6 - included support for local timezones so UTC timestamps (from live event logs) are now translated into local time zones at point of data refresh.
-* 15/06/2020 - v7.1 - Major release that includes extended user insights including time tracking for events. 
+26/05/2020 - v6 - included support for local timezones so UTC timestamps (from live event logs) are now translated into local time zones at point of data refresh./n
+15/06/2020 - v7.1 - Major release that includes extended user insights including time tracking for events. 
